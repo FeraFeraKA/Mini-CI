@@ -1,0 +1,12 @@
+node_modules/
+dist/
+logs/*
+!logs/.gitkeep
+*.db
+*.db-wal
+*.db-shm
+*.db-journal
+__pycache__/
+.venv/
+.minici-cache/
+.env

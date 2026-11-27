@@ -1,0 +1,16 @@
+{
+  "name": "minici",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "runner": "pnpm --filter @minici/runner run dev",
+    "build:fixtures": "pnpm --filter './packages/*' -r run build",
+    "test:fixtures": "pnpm --filter './packages/*' -r run test",
+    "typecheck": "pnpm --filter @minici/runner run typecheck"
+  },
+  "devDependencies": {
+    "@types/node": "^22.20.7",
+    "tsx": "^4.23.15",
+    "typescript": "~5.9.3"
+  }
+}
