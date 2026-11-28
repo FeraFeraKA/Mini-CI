@@ -16,6 +16,17 @@ export interface TaskResult {
   stderr: string;
 }
 
+export type TaskOutcome =
+  | {
+      status: "completed";
+      result: TaskResult;
+    }
+  | {
+      status: "error";
+      taskId: string;
+      error: string;
+    };
+
 export async function executeTask(task: Task): Promise<TaskResult> {
   return new Promise((resolve, reject) => {
     const cp = spawn(task.command, task.args, { cwd: task.cwd });
